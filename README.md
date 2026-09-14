@@ -1,44 +1,101 @@
-# Prism Insurance Pvt. Ltd - Power BI Project
+# 🛡️ Insurance Claims & Policy Analytics — Power BI
 
-## 📝 **Case Study:**
+> **Power BI case study focused on premium, claims, policy performance and customer feedback**
 
-### 📈 **Project Overview:**
-Prism Insurance Pvt. Ltd needed to gain actionable insights into their business performance, particularly focusing on **premium collection**, **claim settlements**, **policy distribution**, and **customer feedback analysis**. The objective was to utilize **Power BI** to create an **interactive dashboard** that would support **data-driven decision-making**, enhance **operational efficiency**, and improve **customer satisfaction**.
+## 📌 Business Objective
 
-### 🎯 **Objective:**
-- Analyze **premium amounts**, **coverage amounts**, and **claim statuses** across various **policy types**.
-- Understand **claim trends by age groups** and **gender distribution**.
-- Evaluate **customer feedback sentiment** to identify **areas of improvement**.
+This project analyzes insurance business performance across **premium collection, coverage, claims, policy types, customer demographics and feedback sentiment**.
 
-### 🛠️ **Tools & Technologies Used:**
-- **Power BI:** For **data visualization**, **dashboard creation**, and **interactive reporting**.
-- **DAX (Data Analysis Expressions):** To create **calculated measures** and **dynamic visuals**.
-- **MS Excel:** For **data preparation** and **initial analysis**.
+The objective is to turn operational insurance data into clear KPIs and decision-support insights for business and operations teams.
 
-### 🚦 **Key Insights:**
-- **Premium Collection:** ₹5.97M with **coverage amount** reaching ₹600.33M.
-- **Claim Status Distribution:**
-  - **Rejected:** 4.4K claims
-  - **Settled:** 3.4K claims
-  - **Pending:** 2.3K claims
-- **Policy Type Analysis:**
-  - **Travel policies** generated the **highest premium** (₹2.5M).
-  - **Health and Auto policies** followed with **₹1.2M** and **₹1.0M**, respectively.
-- **Age Group Impact:**
-  - **Adults** had the **highest claim amount** (₹8.5M), followed by **Young Adults** (₹6.7M).
-- **Customer Feedback Sentiment:**
-  - **54% Positive**, **39% Good**, **4% Needs Improvement**
+---
 
-### 📊 **Business Impact:**
-- Enabled **leadership teams** to understand **policy performance** and **identify opportunities**.
-- Supported **decision-making** for **policy enhancements**, **customer service strategies**, and **risk management**.
-- Provided **clear visual insights** to improve **efficiency** and **customer satisfaction**.
+## 🎯 Business Questions
 
-### 🔍 **Future Recommendations:**
-- Introduce **predictive analytics** to forecast **claim trends** and **premium growth**.
-- Develop **customer-centric strategies** based on **sentiment analysis**.
-- Implement **automated reporting** to reduce **manual analysis time**.
+- Which policy types generate the most premium?
+- How is claim activity distributed across policy types and customer age groups?
+- What is the distribution of claim outcomes?
+- Where are customer feedback opportunities visible?
+- Which areas could benefit from deeper risk, service or product analysis?
 
-### 👨‍💼 **Conclusion:**
-The **Power BI dashboard** delivered **valuable insights** to **Prism Insurance Pvt. Ltd**, enabling **data-driven decisions** and contributing to a **more efficient and customer-focused business model**. The project highlights the power of **business intelligence tools** in **transforming raw data into strategic assets**.
+---
 
+## 🛠️ Tools & Technologies
+
+- **Power BI** — dashboarding, reporting and interactive analysis
+- **DAX** — calculated measures and dynamic analysis
+- **Microsoft Excel** — data preparation and initial analysis
+
+---
+
+## 📊 Key Business Metrics & Findings
+
+| Area | Finding |
+|---|---|
+| Premium | **₹5.97M** total premium collection |
+| Coverage | **₹600.33M** total coverage amount |
+| Top premium policy | **Travel — ₹2.5M** |
+| Health premium | **₹1.2M** |
+| Auto premium | **₹1.0M** |
+| Highest claim amount by age group | **Adults — ₹8.5M** |
+| Positive feedback | **54%** |
+| Good feedback | **39%** |
+| Needs improvement | **4%** |
+
+### Claim Status Distribution
+
+- **Rejected:** 4.4K claims
+- **Settled:** 3.4K claims
+- **Pending:** 2.3K claims
+
+---
+
+## 💡 Business Interpretation
+
+### Policy Performance
+
+Travel policies contribute the highest premium in the analyzed dataset, making the segment a useful area for deeper profitability and customer-value analysis.
+
+### Claims
+
+The distribution of rejected, settled and pending claims highlights the importance of monitoring the claim lifecycle rather than looking only at premium volume.
+
+### Customer Experience
+
+Feedback is predominantly positive/good, while the improvement category provides a starting point for investigating service issues and potential drivers of dissatisfaction.
+
+### Next Analytical Step
+
+A production analytics implementation could extend this analysis into **claim turnaround time, claim ratio, policy profitability, renewal behavior and customer-level segmentation**.
+
+---
+
+## 📈 Dashboard Focus
+
+The Power BI analysis covers:
+
+- Premium and coverage performance
+- Claim status distribution
+- Policy-type analysis
+- Claim trends by age group
+- Gender distribution
+- Customer feedback sentiment
+- Interactive business reporting
+
+---
+
+## 🚀 Future Enhancements
+
+- Claim ratio and loss-ratio analysis
+- Claim settlement turnaround time
+- Renewal and retention analysis
+- Policy/customer profitability
+- Predictive claim trend forecasting
+- Automated reporting pipeline
+
+---
+
+## 👤 Author
+
+**Kushank Kashyap**  
+Business Analyst | Data Analyst | Power BI | SQL | Healthcare Analytics
