@@ -2,6 +2,15 @@
 
 > **Power BI case study focused on premium, claims, policy performance and customer feedback**
 
+## Project Files
+
+- [Power BI dashboard (.pbix)](powerbi/Prism_Insurance_PowerBI_Dashboard.pbix)
+- [PDF dashboard report](powerbi/Prism_Insurance_PowerBI_Report.pdf)
+- [Insurance customer feedback workbook](data/Insurance_Customer_Feedback.xlsx)
+- [Insurance source data](data/InsuranceData.csv)
+
+> Dashboard screenshots are not embedded yet; use the PDF report or PBIX above to inspect the visuals.
+
 ## 📌 Business Objective
 
 This project analyzes insurance business performance across **premium collection, coverage, claims, policy types, customer demographics and feedback sentiment**.
