@@ -107,4 +107,4 @@ The Power BI analysis covers:
 ## 👤 Author
 
 **Kushank Kashyap**  
-Business Analyst | Data Analyst | Power BI | SQL | Healthcare Analytics
+Business Analyst | Data Analyst | Power BI | DAX | Insurance Analytics
